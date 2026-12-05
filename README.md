@@ -10,8 +10,11 @@
 <p align="center">
 <img src="https://i.postimg.cc/K8zGdDqF/Untitled61-20261205074928.png" alt="Banner" width="60%">
 
+
 <p align="center">
-<a href="https://self-indulgent.atabook.org/">꒰ 𝒜tabook ꒱ </a>
+  <a href="https://self-indulgent.atabook.org/">
+    <img src="https://i.postimg.cc/htB2Z22R/Untitled65-20261205094628.png" alt="Banner" width="50%">
+  </a>
 </p>
 
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
