@@ -1,1 +1,8 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Russo+One&duration=3050&pause=1&color=787759&background=DADADA00&center=true&multiline=true&width=435&height=100&lines=%D0%9A%D0%B0%D0%BA+%D1%82%D0%B2%D0%BE%D0%B8+%D0%B4%D0%B5%D0%BB%D0%B0%3F+;%D0%9D%D0%B0%D0%B4%D0%B5%D1%8E%D1%81%D1%8C%2C+%D1%82%D1%8B+%D0%B6%D0%B8%D0%B2%D0%B0;%D0%9D%D0%B0%D0%B4%D0%B5%D1%8E%D1%81%D1%8C%2C+%D1%82%D1%8B+%D0%B6%D0%B8%D0%B2%D0%B0;%D0%9D%D0%B0%D0%B4%D0%B5%D1%8E%D1%81%D1%8C%2C+%D1%82%D1%8B+%D0%B6%D0%B8%D0%B2%D0%B0)](https://git.io/typing-svg)
+<p align="center">
+  <img src="https://i.postimg.cc/vm7gd7sM/Untitled70-20261209215133.png" alt="Banner" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://self-indulgent.atabook.org/">ata</a>  ㅤxㅤ
+  <a href="PASTE_URL_2">prns</a>  
+</p>
