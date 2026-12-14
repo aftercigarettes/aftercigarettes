@@ -13,4 +13,4 @@
 
 
 <p align="center">
-hot ppl loves rise kujikawa
+other socials still wip
