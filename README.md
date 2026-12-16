@@ -8,15 +8,9 @@
  ㅤㅤㅤㅤ ㅤㅤㅤmeㅤㅤ ㅤㅤ& ㅤㅤㅤ<a href="https://github.com/meddleabout">@meddleabout</a> ฅ ฅ ⠀
 </p>
 
-
-</p>
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
-  <p align="center">
-  ⋆⋆⋆
-
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 <p align="center">
-  <a href="https://self-indulgent.atabook.org/">ata</a>ㅤ ♡ㅤ
+  <a href="https://self-indulgent.atabook.org/">ata</a>ㅤ ㅤ♡ㅤㅤ
   <a href="https://pronouns.cc/@sylshivan.">prns</a> 
   
 </p>
@@ -29,4 +23,4 @@
 
 
 
-a wip idk
+
