@@ -1,6 +1,6 @@
 
 <p align="">
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤmeㅤㅤ ㅤㅤㅤㅤ& ㅤㅤㅤㅤㅤ<a href="https://github.com/meddleabout">@meddleabout</a> ฅ ฅ ⠀
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤmeㅤㅤ ㅤㅤㅤㅤ& ㅤㅤㅤ<a href="https://github.com/meddleabout">@meddleabout</a> ฅ ฅ ⠀
 
 <p align="center">
   <img src="https://i.postimg.cc/MHLT9Bgn/Untitled79-20261216071559.png" alt="Banner" width="100%">
