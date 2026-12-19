@@ -37,6 +37,17 @@
 . . .
 
 
+<details align="center">
+  <summary>footage of rei translating in the garage for me</summary>
+
+  <br>
+
+  <img src="https://i.postimg.cc/NMdrK04g/Screenshot-20261217-194857.jpg" height="900">&nbsp;
+  <img src="https://i.postimg.cc/L47nww0M/Screenshot-20261217-200149.jpg" height="900">&nbsp;
+  <img src="https://i.postimg.cc/MpYBCtQc/Screenshot-20261217-203254.jpg" height="900">
+ ++ more to be added soon!
+
+</details>
 
 
 
