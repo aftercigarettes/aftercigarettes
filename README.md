@@ -38,7 +38,7 @@
 
 
 <details align="center">
-  <summary>footage of rei translating in the garage for me</summary>
+  <summary>footageㅤ ofㅤ rei ㅤtranslating ㅤI͟n͟ t͟h͟e͟ g͟a͟r͟a͟g͟e͟ ㅤforㅤ me ㅤ<3 </summary>
 
   <br>
 
