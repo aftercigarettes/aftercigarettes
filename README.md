@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="PASTE_URL_HERE">pfp credits</a>
+  <a href="https://pin.it/3H71Wlxa9">pfp credits</a>
 
 
 
